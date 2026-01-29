@@ -1,0 +1,18 @@
+.sidebar {
+  width: 220px;
+  background-color: var(--bg-secondary);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar a {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.sidebar a.active {
+  color: var(--primary);
+  font-weight: 600;
+}

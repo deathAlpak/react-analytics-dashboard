@@ -1,0 +1,17 @@
+.stat-card {
+  background-color: var(--bg-secondary);
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 200px;
+}
+
+.stat-title {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.stat-value {
+  margin-top: 8px;
+  font-size: 28px;
+  color: var(--text);
+}
